@@ -1,0 +1,6 @@
+Problem: People with hearing loss pay $5,000+ for hearing aids but receive zero guidance on free captioning apps, support groups, government programs, or low-cost provider directories. Example: Maria, 68, bought $6,200 hearing aids but doesn't know about free real-time captioning (Live Transcribe), the Hearing Loss Association of America's free chapters, or her state's telephone relay equipment program.
+Who: Adults 55+ with mild-to-severe hearing loss who have purchased or are considering hearing aids, and their caregivers.
+Today: They search scattered forums (Reddit, HearingTracker), pay audiologists $150+/hr for resource referrals, or go without support entirely. No centralized, ad-free, printable guide exists.
+Alternatives: 1) HearingTracker.com — has provider reviews but pushes paid devices, lacks printable checklists, and mixes ads with resources. 2) HLAA.org — excellent nonprofit but resources are buried in menus, no side-by-side comparison sheet, and no maintenance checklist for device care.
+Why this wins: Single static site (Markdown + HTML) with zero ads, zero tracking, zero upsells. Includes printable comparison sheet (captioning apps vs. features) and monthly maintenance checklist. Curated only genuinely free resources. Works offline once downloaded.
+VERDICT: BUILD
